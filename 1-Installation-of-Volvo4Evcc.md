@@ -30,7 +30,12 @@ Welcome to the installation guide for the Volvo4Evcc module. See the below insta
 
 1. Manual run: 
 
-   ``` ```
+   ```./volvo4evcc/start.ps1```
+   ![image](https://github.com/user-attachments/assets/79f43978-4cbf-4468-98e8-1bd475b31908)
+
+
+   ![image](https://github.com/user-attachments/assets/1f0b40d7-b4e9-4745-bfb6-361316e9dd66)
+
 
 1. Add a Cronjob to recycle the app. i would recommend at least daily or faster so if for any reason something crashes it will auto resolve as long as the token is valid.
    

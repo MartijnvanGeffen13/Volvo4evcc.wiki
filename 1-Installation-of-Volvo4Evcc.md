@@ -14,25 +14,29 @@ Welcome to the installation guide for the Volvo4Evcc module. See the below insta
 
 1. Start Powershell and configure the module via the below commands
 
-   `PWSH`
-   `Import-module "$($PWD.path)/Volvo4Evcc/Volvo4Evcc.psd1"`
+   ```PWSH
+   Import-module "$($HOME)/Volvo4Evcc/Volvo4Evcc.psd1"```
 
    ![image](https://github.com/user-attachments/assets/a91804f7-9c3c-4b91-b6fa-a6a67c42c15d)
 
 1. Configure the module this only needs to be done once: Answer all questions.  Note the VCCAPI key you got from the prerequisite steps when you created the Volvo app. Note you cant copy there until you unhide the key on the portal.
 
-   `Set-Volvoauthentication`
+   ```Set-Volvoauthentication```
 
    This should give you the global table with config and encrypted credentials back: 
    ![image](https://github.com/user-attachments/assets/7e39588e-53f2-45b7-ac2c-47f2dbeab96e)
 
-1.
+1. At this point you can either create the crontab job or start the app once manually to do the OTP flow , i would advise start manually
+
+1. Manual run: 
+
+   ``` ```
 
 1. Add a Cronjob to recycle the app. i would recommend at least daily or faster so if for any reason something crashes it will auto resolve as long as the token is valid.
    
-   The example below restarts the task every 1 minute past 0 6 12 and 18 hours (4 times a day)
+   The example below restarts the task every 1 minute past 0 6 12 and 18 hours (4 times a day the script will auto kill the old job)
 
    ```1 0,6,12,18 * * *  pwsh -file '/home/scriptkiddie/volvo4evcc/start.ps1'```
 
-   ![image](https://github.com/user-attachments/assets/99a2dd39-7159-463f-b47f-8038eed48a36)
+   ![image](https://github.com/user-attachments/assets/78c87daa-b941-4940-bc17-d9f794102069)
 

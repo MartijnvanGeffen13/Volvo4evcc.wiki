@@ -31,13 +31,16 @@ The volvo developer account will grant you the permissions to talk to the API. w
 
 
 
-
-
-
-
-
-
+# Installation of Powershell 7.4+
 
 ## Installation on a Linux host 
 
+The Microsoft Docs describe the steps per distribution. For most distros its just a package.
 
+https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-linux?view=powershell-7.4
+
+## Installation on a Windows host 
+
+The Microsoft Docs describe the steps for downloading the latest via zip or exe install.
+
+https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.4

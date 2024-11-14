@@ -28,4 +28,11 @@ Welcome to the installation guide for the Volvo4Evcc module. See the below insta
 
 1.
 
-1. 
+1. Add a Cronjob to recycle the app. i would recommend at least daily or faster so if for any reason something crashes it will auto resolve as long as the token is valid.
+   
+   The example below restarts the task every 1 minute past 0 6 12 and 18 hours (4 times a day)
+
+   ```1 0,6,12,18 * * *  pwsh -file '/home/scriptkiddie/volvo4evcc/start.ps1'```
+
+   ![image](https://github.com/user-attachments/assets/99a2dd39-7159-463f-b47f-8038eed48a36)
+

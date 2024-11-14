@@ -1,7 +1,7 @@
 To implement your car you can for now use the below YAML code until a template will be made available. Please update the IP of the server hosting the Volvo4Evcc component.
 
 
-`
+```
 vehicles:
   - name: EX30
     title: EX30
@@ -37,4 +37,4 @@ vehicles:
       headers:
         - content-type: application/json
       jq: .data.electricRange.value
-`
+```

@@ -6,9 +6,26 @@ Welcome to the installation guide for the Volvo4Evcc module. See the below insta
 
 1. Use a git clone to clone the latest version to you home folder. (If you use a different folder make sure to update the start script later) 
 
-`Git Clone https://github.com/MartijnvanGeffen13/Volvo4evcc.git'
+  `Git Clone https://github.com/MartijnvanGeffen13/Volvo4evcc.git`
 
 1. This should result into the clone being in /home/<Username>/Volvo4Evcc
 
-![image](https://github.com/user-attachments/assets/f1cc0543-2574-4810-922c-c129d2725929)
+  ![image](https://github.com/user-attachments/assets/f1cc0543-2574-4810-922c-c129d2725929)
 
+1. Start Powershell and configure the module via the below commands
+
+  `PWSH`
+  `Import-module "$($PWD.path)/Volvo4Evcc/Volvo4Evcc.psd1"`
+
+  ![image](https://github.com/user-attachments/assets/a91804f7-9c3c-4b91-b6fa-a6a67c42c15d)
+
+1. Configure the module this only needs to be done once: Answer all questions.  Note the VCCAPI key you got from the prerequisite steps when you created the Volvo app. Note you cant copy there until you unhide the key on the portal.
+
+  `Set-Volvoauthentication`
+
+  This should give you the global table with config and encrypted credentials back: 
+  ![image](https://github.com/user-attachments/assets/7e39588e-53f2-45b7-ac2c-47f2dbeab96e)
+
+1.
+
+1. 

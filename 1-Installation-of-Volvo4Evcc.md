@@ -31,10 +31,14 @@ Welcome to the installation guide for the Volvo4Evcc module. See the below insta
 1. Manual run: 
 
    ```./volvo4evcc/start.ps1```
+
    ![image](https://github.com/user-attachments/assets/79f43978-4cbf-4468-98e8-1bd475b31908)
 
+   In a other session or tool open the volvo4evccconfig.xml and edit the OTP to the token you received via mail.
 
    ![image](https://github.com/user-attachments/assets/1f0b40d7-b4e9-4745-bfb6-361316e9dd66)
+
+1. The console should now show success startup. you can now create a Cronjob to start the tool. (Note token is only valid for 25 min so Cron job should start with this time else you need a new OTP)
 
 
 1. Add a Cronjob to recycle the app. i would recommend at least daily or faster so if for any reason something crashes it will auto resolve as long as the token is valid.

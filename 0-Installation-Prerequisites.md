@@ -4,6 +4,7 @@ To have a succesfull integration between your car and EVCC a few components are 
 
 * Create a Volvo developer account for the Volvo API
 * Have a windows or Linux server with Powershell 7.4 + 
+* Powershell DNS module
 
 
 
@@ -39,8 +40,17 @@ The Microsoft Docs describe the steps per distribution. For most distros its jus
 
 https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-linux?view=powershell-7.4
 
+On your host run powershell and install
+
+```PWSH``` 
+```Install-Module "DnsClient-PS"```
+
 ## Installation on a Windows host 
 
 The Microsoft Docs describe the steps for downloading the latest via zip or exe install.
 
 https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.4
+
+Start Powershell as admin and run
+
+```Install-Module "DnsClient-PS"```

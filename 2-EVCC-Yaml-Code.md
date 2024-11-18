@@ -5,7 +5,7 @@ Currently the API seems to expose the connected state with a capital "V", this i
 
 ```
 vehicles:
-  - name: EX30
+    - name: EX30
     title: EX30
     type: custom
     capacity: 51 # in kWh
@@ -17,21 +17,12 @@ vehicles:
         - content-type: application/jso
       jq: .data.batteryChargeLevel.value
     status:
-      source: combined
-      plugged:
-        source: http
-        uri: http://192.168.178.201:6060
-        method: GET
-        headers:
-          - content-type: application/json
-        jq: .data.chargingConnectionStatus.value
-      charging:
-        source: http
-        uri: http://192.168.178.201:6060
-        method: GET
-        headers:
-          - content-type: application/json
-        jq: .data.chargingSystemStatus.value
+      source: http
+      uri: http://192.168.178.201:6060
+      method: GET
+      headers:
+        - content-type: application/json
+      jq: .data.EvccStatus.Value
     range:
       source: http
       uri: http://192.168.178.201:6060
@@ -39,4 +30,5 @@ vehicles:
       headers:
         - content-type: application/json
       jq: .data.electricRange.value
+
 ```

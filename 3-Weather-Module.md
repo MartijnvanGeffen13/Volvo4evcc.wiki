@@ -19,6 +19,17 @@ If you need to disable it run the set command again.
 If you want to finetune the module all settings are stored in the volvo4evccconfig.xml file. You can change the weather settings there is you need to.
 
 
+If configured properly than API will show you sun hours for today and 3 day average:
+
+![image](https://github.com/user-attachments/assets/7a99d2cb-7907-4a9d-a4ca-4a675eaf1272)
+
+
+Today is sunny so MinSoc = 30,  3 day average is very low so tomorrow and day after is bad weather so good change tomorrow morning it will Raise MinSoc to 75 (Or 50 depending on how bad it will be on the new 3th day) leaving 25 % for solar charging if needed. 
+
+![image](https://github.com/user-attachments/assets/94abbe02-d261-4fdf-bc72-ac480beca585)
+
+
+
 ***
 
     'Weather.Enabled' = $false              - Enabled or Not

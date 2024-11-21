@@ -1,3 +1,5 @@
+# Weather Module Config and setup
+
 The weather module uses Weather information from api.open-meteo.com. 
 
 The idea is to optimise solar charge and automate the MinSoc value of EVCC , Simple idea,  No sun raise MinSoc so car gets charged to minimal level and seen no sun that should be higher. When there is sun the MinSoc will be set lower or lowest based on a 3 day average of sun. If the module detects changes or today is sunny it will directly overwrite the MinSoc to lowest level. 
@@ -23,14 +25,18 @@ If configured properly than API will show you sun hours for today and 3 day aver
 
 ![image](https://github.com/user-attachments/assets/7a99d2cb-7907-4a9d-a4ca-4a675eaf1272)
 
+## Weather Module in action
 
 Today is sunny so MinSoc = 30,  3 day average is very low so tomorrow and day after is bad weather so good change tomorrow morning it will Raise MinSoc to 75 (Or 50 depending on how bad it will be on the new 3th day) leaving 25 % for solar charging if needed. 
 
 ![image](https://github.com/user-attachments/assets/94abbe02-d261-4fdf-bc72-ac480beca585)
 
+![image](https://github.com/user-attachments/assets/b038e037-e3ad-4fb8-b839-512ba8f9451c)
 
 
 ***
+
+## Weather module Extra settings
 
     'Weather.Enabled' = $false              - Enabled or Not
     'Weather.Longitude' = 1                 - Your location longitude (Encrypted)

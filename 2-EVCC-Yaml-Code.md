@@ -22,7 +22,7 @@ vehicles:
       method: GET
       headers:
         - content-type: application/json
-      jq: .data.EvccStatus.Value
+      jq: .data.EvccStatus.value
     range:
       source: http
       uri: http://192.168.178.201:6060

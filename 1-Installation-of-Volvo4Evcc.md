@@ -15,9 +15,10 @@ Welcome to the installation guide for the Volvo4Evcc module. See the below insta
 1. Start Powershell and configure the module via the below commands
 
    ```PWSH
-   Import-module "$($HOME)/Volvo4Evcc/Volvo4Evcc.psd1"```
+   Import-module "$($HOME)/Volvo4Evcc/Volvo4Evcc.psd1"
+   ```
 
-   ![image](https://github.com/user-attachments/assets/a91804f7-9c3c-4b91-b6fa-a6a67c42c15d)
+    ![image](https://github.com/user-attachments/assets/a91804f7-9c3c-4b91-b6fa-a6a67c42c15d)
 
 1. Configure the module this only needs to be done once: Answer all questions.  Note the VCCAPI key you got from the prerequisite steps when you created the Volvo app. Note you cant copy there until you unhide the key on the portal.
 

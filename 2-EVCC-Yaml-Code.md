@@ -5,7 +5,7 @@ Currently the API seems to expose the connected state with a capital "V", this i
 
 ```
 vehicles:
-    - name: EX30
+  - name: EX30
     title: EX30
     type: custom
     capacity: 51 # in kWh

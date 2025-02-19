@@ -26,6 +26,8 @@ Setup:
 
 ![image](https://github.com/user-attachments/assets/6db07b37-5cb7-4cae-97cf-c9cf5c8179d3)
 
+1. Start the script start.ps1 or scheduled it via Cron or services (See normal installation wiki for cron.)
+
 1. When asked for OTP you can edit the file directly from WinSCP:
 ![image](https://github.com/user-attachments/assets/0105ca76-90d0-413d-956f-7d6dbd5f3c23)
 

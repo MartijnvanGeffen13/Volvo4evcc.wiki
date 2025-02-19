@@ -8,8 +8,12 @@ You have to update your YAML to support the names you choose during setup and as
 
 
 ![image](https://github.com/user-attachments/assets/c989fd5d-8d2f-4036-a965-59aecd09163f)
+![image](https://github.com/user-attachments/assets/5577d7de-bbd9-4e20-8a29-b761437d00bc)
 
 Setup:
+1. Download the ZIP or clone from the branch multiple cars simple
+
+![image](https://github.com/user-attachments/assets/f0d8b536-b399-4d80-89b5-6b6e958bb3c7)
 
 1. Import-module "$($HOME)/Volvo4Evcc/Volvo4Evcc.psd1"            <<-- make sure path and case in the command is correct you can also use FQN
 1. Set-Volvoauthentication                                        <<-- this will ask you the config questions

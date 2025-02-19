@@ -8,3 +8,10 @@ You have to update your YAML to support the names you choose during setup and as
 
 
 ![image](https://github.com/user-attachments/assets/c989fd5d-8d2f-4036-a965-59aecd09163f)
+
+Setup:
+
+1. Import-module "$($HOME)/Volvo4Evcc/Volvo4Evcc.psd1"            <<-- make sure path and case in the command is correct you can also use FQN
+1. Set-Volvoauthentication                                        <<-- this will ask you the config questions
+
+![image](https://github.com/user-attachments/assets/97a9b62a-a68f-4218-b80f-cafbf1922b58)

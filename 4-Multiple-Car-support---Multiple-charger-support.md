@@ -17,7 +17,7 @@ Setup:
 ![image](https://github.com/user-attachments/assets/6db07b37-5cb7-4cae-97cf-c9cf5c8179d3)
 
 Sample Yaml for EVCC: name in yaml Must corresponds to the name it asks you for during setup in powershell
-
+```
 vehicles:
   - name: EX30
     title: EX30
@@ -69,3 +69,4 @@ vehicles:
       headers:
         - content-type: application/json
       jq: .EX31.electricRange.value
+```

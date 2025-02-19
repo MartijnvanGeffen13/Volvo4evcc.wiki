@@ -16,7 +16,7 @@ Setup:
 
 ![image](https://github.com/user-attachments/assets/6db07b37-5cb7-4cae-97cf-c9cf5c8179d3)
 
-Sample Yaml for EVCC: name in yaml Must corresponds to the name it asks you for during setup in powershell
+Sample Yaml for EVCC: name in yaml **AND IN EACH JQ** Must corresponds to the name it asks you for during setup in powershell
 ```
 vehicles:
   - name: EX30

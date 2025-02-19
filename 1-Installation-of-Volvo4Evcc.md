@@ -50,3 +50,57 @@ Welcome to the installation guide for the Volvo4Evcc module. See the below insta
 
    ![image](https://github.com/user-attachments/assets/78c87daa-b941-4940-bc17-d9f794102069)
 
+
+Sample Yaml for EVCC: name in yaml Must corresponds to the name it asks you for during setup in powershell
+
+vehicles:
+  - name: EX30
+    title: EX30
+    type: custom
+    capacity: 51 # in kWh
+    soc:
+      source: http
+      uri: http://172.28.132.154:6060
+      method: GET
+      headers:
+        - content-type: application/jso
+      jq: .EX30.batteryChargeLevel.value
+    status:
+      source: http
+      uri: http://172.28.132.154:6060
+      method: GET
+      headers:
+        - content-type: application/json
+      jq: .EX30.EvccStatus.value
+    range:
+      source: http
+      uri: http://172.28.132.154:6060
+      method: GET
+      headers:
+        - content-type: application/json
+      jq: .EX30.electricRange.value
+  - name: EX31
+    title: EX31
+    type: custom
+    capacity: 51 # in kWh
+    soc:
+      source: http
+      uri: http://172.28.132.154:6060
+      method: GET
+      headers:
+        - content-type: application/jso
+      jq: .EX31.batteryChargeLevel.value
+    status:
+      source: http
+      uri: http://172.28.132.154:6060
+      method: GET
+      headers:
+        - content-type: application/json
+      jq: .EX31.EvccStatus.value
+    range:
+      source: http
+      uri: http://172.28.132.154:6060
+      method: GET
+      headers:
+        - content-type: application/json
+      jq: .EX31.electricRange.value

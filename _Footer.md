@@ -1,1 +1,1 @@
-# Documentation uis being updated to reflect new OAUTH
+# Documentation is being updated to reflect new OAUTH

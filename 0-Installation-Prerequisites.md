@@ -18,7 +18,7 @@ The volvo developer account will grant you the permissions to talk to the API. w
 
    ![image](https://github.com/user-attachments/assets/8eb0c2ee-8115-4691-9ca3-3c1c58cf682a)
 
-1. Next you will need to create a developer app. Dont worry this wont be publisched and never leaves the development state
+1. Next you will need to create a developer app. The App will now be published for private use.
 1. Click on your name in the right corner
    ![image](https://github.com/user-attachments/assets/3d787c1d-cc6b-4981-990d-9bb31116f252)
 

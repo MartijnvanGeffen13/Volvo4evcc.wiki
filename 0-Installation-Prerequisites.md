@@ -25,11 +25,13 @@ The volvo developer account will grant you the permissions to talk to the API. w
 1. Create your application , the name is not important:
    ![image](https://github.com/user-attachments/assets/4f7837e3-c829-47b0-a208-d97e19705413)
 
-1. This will give you the API Access keys. These are needed later in the application. 
+1. You application is created and displayed above the create button , open the dropdown and use the publish button
 
-1. You will now need to publisch you APP
+![image](https://github.com/user-attachments/assets/47597213-6c88-47fe-b790-427688113a28)
 
+1. Complete the request form and for any why or what question just use EVCC.
 
+1. select the 
 
 
 # Installation of Powershell 7.4+

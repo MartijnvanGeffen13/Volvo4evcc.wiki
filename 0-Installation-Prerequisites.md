@@ -31,7 +31,18 @@ The volvo developer account will grant you the permissions to talk to the API. w
 
 1. Complete the request form and for any why or what question just use EVCC.
 
-1. select the 
+1. select atleast the follow 5 option for permissions:
+![image](https://github.com/user-attachments/assets/2cfe6aca-f6c7-4702-8e7e-cef01fe65e2c)
+
+1. For the REDIRECTURL this is the most important to use EXACTLY this url:  https://volvo4evcc.local/oauth/callback
+
+![image](https://github.com/user-attachments/assets/53560933-6705-4906-a13e-5384377bfa52)
+
+1. click view summary and submit
+
+1. Next this will give you a 1 time only client ID and secret SAFE these now in a temp location and delete them after successful implementation!!!.
+
+![image](https://github.com/user-attachments/assets/7f0c9542-fb9f-4b46-b4aa-f4727a0722f7)
 
 
 # Installation of Powershell 7.4+

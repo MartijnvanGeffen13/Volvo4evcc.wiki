@@ -25,9 +25,9 @@ The volvo developer account will grant you the permissions to talk to the API. w
 1. Create your application , the name is not important:
    ![image](https://github.com/user-attachments/assets/4f7837e3-c829-47b0-a208-d97e19705413)
 
-1. This will give you the API Access keys. These are needed later in the application. (DO NOT PUBLISH YOUR APP. YOU HAVE 10K CALLS A DAY AS DEV APP YOU ONLY NEED 1500 a day if your car was charging all day long. The app is optimized to not poll when not connected or slow when not charging)
-   
-   ![image](https://github.com/user-attachments/assets/f42e19f6-680c-4c13-a453-3aa3ce6546ff)
+1. This will give you the API Access keys. These are needed later in the application. 
+
+1. You will now need to publisch you APP
 
 
 

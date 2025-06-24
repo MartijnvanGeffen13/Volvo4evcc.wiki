@@ -27,10 +27,18 @@ Welcome to the installation guide for the Volvo4Evcc module. See the below insta
 
    ```Set-Volvoauthentication```
 
-   This should give you the global table with config and encrypted credentials back: 
-   ![image](https://github.com/user-attachments/assets/7e39588e-53f2-45b7-ac2c-47f2dbeab96e)
+- Redicrect URI MUST BE same as when you created the app registration on volvo site use this EXACTLY->  https%3A%2F%2Fvolvo4evcc.local%2Foauth%2Fcallback
+- ClientID -> Value you got from the volvo site 
+- ClientSecret -> Value you got from the volvo site 
+- VCCApiKey -> Value you got from the volvo site 
+- VIN -> Your car VIN (Only 1 supported atm)
+- EVCC URL -> Your FQDN and port to evcc
 
-1. At this point you can either create the crontab job or start the app once manually to do the OTP flow , i would advise start manually
+   This should give you the global table with config and encrypted credentials back: 
+   ![image](https://github.com/user-attachments/assets/17e522fe-a095-4bcd-9827-abf7f07a4b3f)
+
+
+1. At this point you can either create the crontab job or start the app once manually to do the OAUTH flow , i would advise start manually
 
 1. Manual run: 
 

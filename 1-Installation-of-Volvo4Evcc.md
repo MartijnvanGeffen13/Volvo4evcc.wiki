@@ -44,14 +44,28 @@ Welcome to the installation guide for the Volvo4Evcc module. See the below insta
 
    ```./volvo4evcc/start.ps1```
 
-   ![image](https://github.com/user-attachments/assets/79f43978-4cbf-4468-98e8-1bd475b31908)
+   ![image](https://github.com/user-attachments/assets/541c255a-dd2c-4036-84cb-1c6a90e81380)
 
-   In a other session or tool open the volvo4evccconfig.xml and edit the OTP to the token you received via mail.
+1. Copy the Full BLUE URL to a browser and login
 
-   ![image](https://github.com/user-attachments/assets/1f0b40d7-b4e9-4745-bfb6-361316e9dd66)
+   ![image](https://github.com/user-attachments/assets/5bc492c8-682c-4269-9c29-6f47b87d6190)
+ 
+   If asked for consent also consent but only Press the button Once it will look like it freeze but it reaches out to the site that does not exist.
 
-1. The console should now show success startup. you can now create a Cronjob to start the tool. (Note token is only valid for 25 min so Cron job should start with this time else you need a new OTP)
+1. on the new site that errors out take the challange code and past it in the volvo4evccconfig.xml  (Note you only have a small time window to do this as token is only valid for a few minutes.)
 
+   ![image](https://github.com/user-attachments/assets/1c3ed894-ba77-4644-9986-25838b995a38)
+
+1. Past the code in the volvo4evccconfig.xml file under Credentials.OAuthCode
+
+   ![image](https://github.com/user-attachments/assets/7e7e45f8-fe46-40b5-a173-a533ef5d9348)
+
+1. You should see the startup of the tool , if your to slow tool will stop and you need to start again the tool and login using the blue URL from above.
+
+   ![image](https://github.com/user-attachments/assets/7418bec8-595d-4904-8130-ad7d7275aef2)
+
+
+1. you can now create a Cronjob to start the tool (Must start within 5 minutes due to shorter Tokens livetime on the new API). 
 
 1. Add a Cronjob to recycle the app. i would recommend at least daily or faster so if for any reason something crashes it will auto resolve as long as the token is valid.
    

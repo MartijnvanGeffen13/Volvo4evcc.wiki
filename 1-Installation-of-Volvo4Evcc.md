@@ -18,8 +18,6 @@ Welcome to the installation guide for the Volvo4Evcc module. See the below insta
    Import-module "$($HOME)/Volvo4Evcc/Volvo4Evcc.psd1"
    ```
 
-    ![image](https://github.com/user-attachments/assets/a91804f7-9c3c-4b91-b6fa-a6a67c42c15d)
-
 ![image](https://github.com/user-attachments/assets/2df06f43-6235-4e4c-a821-3d2eef76d341)
 
 

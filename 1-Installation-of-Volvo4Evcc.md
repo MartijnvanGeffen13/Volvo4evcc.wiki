@@ -18,9 +18,6 @@ Welcome to the installation guide for the Volvo4Evcc module. See the below insta
    Import-module "$($HOME)/Volvo4Evcc/Volvo4Evcc.psd1"
    ```
 
-![image](https://github.com/user-attachments/assets/2df06f43-6235-4e4c-a821-3d2eef76d341)
-
-
 1. Configure the module this only needs to be done once: Answer all questions.  Note the VCCAPI key you got from the prerequisite steps when you created the Volvo app. Note you cant copy there until you unhide the key on the portal.
 
    ```Set-Volvoauthentication```

@@ -2,7 +2,8 @@ To implement your car you can for now use the below YAML code until a template w
 
 ```
 vehicles:
-    - name: EX30
+
+  - name: EX30
     title: EX30
     type: custom
     capacity: 51 # in kWh
@@ -19,7 +20,7 @@ vehicles:
       method: GET
       headers:
         - content-type: application/json
-      jq: .data.EvccStatus.value
+      jq: .EvccStatus.value
     range:
       source: http
       uri: http://192.168.178.201:6060
@@ -27,6 +28,7 @@ vehicles:
       headers:
         - content-type: application/json
       jq: .electricRange.value
+
 
 
 ```

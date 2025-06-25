@@ -60,7 +60,7 @@ Welcome to the installation guide for the Volvo4Evcc module. See the below insta
 
 1. You should see the startup of the tool , if your to slow tool will stop and you need to start again the tool and login using the blue URL from above.
 
-   ![image](https://github.com/user-attachments/assets/7418bec8-595d-4904-8130-ad7d7275aef2)
+   ![image](https://github.com/user-attachments/assets/0488de6b-18bf-4d10-a8d9-d0bf20261133)
 
 
 1. you can now create a Cronjob to start the tool (Must start within 5 minutes due to shorter Tokens livetime on the new API). 

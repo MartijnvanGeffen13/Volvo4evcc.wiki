@@ -35,6 +35,11 @@ Welcome to the installation guide for the Volvo4Evcc module. See the below insta
    This should give you the global table with config and encrypted credentials back: 
    ![image](https://github.com/user-attachments/assets/17e522fe-a095-4bcd-9827-abf7f07a4b3f)
 
+1. If you want the weather module enabled  
+   
+   ```PWSH
+   set-volvoAuthentication -WeatherInfo
+   ```
 
 1. At this point you can either create the crontab job or start the app once manually to do the OAUTH flow , i would advise start manually
 

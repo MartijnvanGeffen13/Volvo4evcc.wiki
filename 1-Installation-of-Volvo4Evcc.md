@@ -19,6 +19,7 @@ Welcome to the installation guide for the Volvo4Evcc module. See the below insta
    ```PWSH
    Import-module "$($HOME)/Volvo4evcc/Volvo4evcc.psd1"
    ```
+   ![image](https://github.com/user-attachments/assets/a000ac5c-eb15-4f40-8784-d4ab4d14e688)
 
 1. Configure the module this only needs to be done once: Answer all questions.  Note the VCCAPI key you got from the prerequisite steps when you created the Volvo app. Note you cant copy there until you unhide the key on the portal.
 

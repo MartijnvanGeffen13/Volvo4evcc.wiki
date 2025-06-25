@@ -45,8 +45,10 @@ Welcome to the installation guide for the Volvo4Evcc module. See the below insta
 
 1. Manual run: 
 
-   ```cd ./Volvo4evcc
-      ./start.ps1```
+   ```PWSH
+   cd ./Volvo4evcc
+   ./start.ps1
+   ```
 
    ![image](https://github.com/user-attachments/assets/541c255a-dd2c-4036-84cb-1c6a90e81380)
 
